@@ -1,1 +1,462 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="LSi GameStudio — независимая студия разработки игр"><title>Rigvanto | LSi GameStudio</title><link rel="icon" href="assets/studio.webp"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head><body><header><a class="brand" href="index.html"><img src="assets/studio.webp" alt="">LSi<span> / </span>GameStudio</a><nav><a href="index.html#games" data-ru="Игры" data-en="Games">Игры</a><a href="index.html#news" data-ru="Новости" data-en="News">Новости</a><a href="index.html#support" data-ru="Поддержка" data-en="Support">Поддержка</a><button id="lang" aria-label="Switch language">EN</button></nav></header><main><section class="hero gamehero"><div class="hero-copy"><div class="eyebrow">ANDROID / TYCOON</div><h1>Rigvanto</h1><h2>PC Shop Tycoon</h2><span class="badge" data-ru="Готовится к выпуску" data-en="Preparing for release">Готовится к выпуску</span><p data-ru="Создай компьютерный магазин, управляй закупками, ценами и развивай бизнес." data-en="Build a computer shop, manage stock and prices, and grow your business.">Создай компьютерный магазин, управляй закупками, ценами и развивай бизнес.</p><a class="button" href="#gallery" data-ru="Скриншоты ↓" data-en="Screenshots ↓">Скриншоты ↓</a></div><img class="hero-art" src="assets/rigvanto.webp" alt="Rigvanto promotional artwork"></section><section id="gallery"><div class="eyebrow">01 / GAMEPLAY</div><h2 data-ru="Галерея игры" data-en="Game gallery">Галерея игры</h2><div class="gallery"><button class="shot" data-src="assets/game.webp"><img loading="lazy" src="assets/game.webp" alt="Компьютерный магазин"><span data-ru="Компьютерный магазин" data-en="Computer shop">Компьютерный магазин</span></button><button class="shot" data-src="assets/catalog.webp"><img loading="lazy" src="assets/catalog.webp" alt="Ассортимент"><span data-ru="Ассортимент" data-en="Product catalog">Ассортимент</span></button><button class="shot" data-src="assets/product.webp"><img loading="lazy" src="assets/product.webp" alt="Анализ прибыли"><span data-ru="Анализ прибыли" data-en="Profit analysis">Анализ прибыли</span></button><button class="shot" data-src="assets/recommendations.webp"><img loading="lazy" src="assets/recommendations.webp" alt="Планирование закупок"><span data-ru="Планирование закупок" data-en="Purchasing recommendations">Планирование закупок</span></button><button class="shot" data-src="assets/pricing.webp"><img loading="lazy" src="assets/pricing.webp" alt="Ценообразование"><span data-ru="Ценообразование" data-en="Pricing">Ценообразование</span></button><button class="shot" data-src="assets/expansion.webp"><img loading="lazy" src="assets/expansion.webp" alt="Расширение магазина"><span data-ru="Расширение магазина" data-en="Store expansion">Расширение магазина</span></button></div></section><section><div class="eyebrow">02 / DEVELOPMENT</div><h2 data-ru="История разработки" data-en="Development history">История разработки</h2><article class="panel"><h3>0.4.2</h3><p data-ru="Подготовка сборки к закрытому тестированию." data-en="Build preparation for closed testing.">Подготовка сборки к закрытому тестированию.</p><h3>0.4.3</h3><p data-ru="Планируется: финальная подготовка к публикации." data-en="Planned: final release preparation.">Планируется: финальная подготовка к публикации.</p></article></section><section><a href="privacy.html" data-ru="Политика конфиденциальности" data-en="Privacy policy">Политика конфиденциальности</a> · <a href="terms.html" data-ru="Соглашение" data-en="Terms">Соглашение</a></section></main><dialog id="viewer"><button id="close" aria-label="Close">✕</button><button id="prev" aria-label="Previous">‹</button><img alt=""><button id="next" aria-label="Next">›</button></dialog><footer>© 2026 LSi GameStudio</footer></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Rigvanto: PC Shop Tycoon — симулятор компьютерного бизнеса от LSi GameStudio.">
+<title>Rigvanto | LSi GameStudio</title>
+<link rel="icon" href="assets/studio.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+
+<body>
+
+<header>
+    <a class="brand" href="index.html">
+        <img src="assets/studio.webp" alt="">
+        LSi<span> / </span>GameStudio
+    </a>
+
+    <nav>
+        <a href="index.html#games" data-ru="Игры" data-en="Games">Игры</a>
+        <a href="index.html#news" data-ru="Новости" data-en="News">Новости</a>
+        <a href="index.html#support" data-ru="Поддержка" data-en="Support">Поддержка</a>
+        <button id="lang" aria-label="Switch language">EN</button>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero gamehero">
+    <div class="hero-copy">
+
+        <div class="eyebrow">WINDOWS / ANDROID / TYCOON</div>
+
+        <h1>Rigvanto</h1>
+        <h2>PC Shop Tycoon</h2>
+
+        <span class="badge" data-ru="Версия 0.5.0" data-en="Version 0.5.0">
+            Версия 0.5.0
+        </span>
+
+        <p data-ru="Создавай компьютерный магазин, собирай ПК, выполняй индивидуальные заказы, ремонтируй технику и развивай собственный бизнес."
+           data-en="Build your computer shop, assemble PCs, complete custom orders, repair hardware and grow your business.">
+            Создавай компьютерный магазин, собирай ПК, выполняй индивидуальные заказы, ремонтируй технику и развивай собственный бизнес.
+        </p>
+
+        <a class="button" href="#updates"
+           data-ru="Что нового ↓"
+           data-en="What's new ↓">
+            Что нового ↓
+        </a>
+
+        <a class="button" href="#gallery"
+           data-ru="Скриншоты ↓"
+           data-en="Screenshots ↓">
+            Скриншоты ↓
+        </a>
+
+    </div>
+
+    <img class="hero-art"
+         src="assets/rigvanto.webp"
+         alt="Rigvanto promotional artwork">
+
+</section>
+
+
+<section id="updates">
+
+    <div class="eyebrow">01 / LATEST UPDATE</div>
+
+    <h2 data-ru="Масштабное обновление 0.5.0"
+        data-en="Major Update 0.5.0">
+        Масштабное обновление 0.5.0
+    </h2>
+
+    <article class="panel">
+
+        <img src="assets/update_050.png"
+             alt="Rigvanto Update 0.5.0"
+             loading="lazy"
+             style="width:100%;height:auto;border-radius:16px;display:block;margin-bottom:24px;">
+
+        <span class="badge">UPDATE 0.5.0</span>
+
+        <h2>PC Building &amp; Service Update</h2>
+
+        <p data-ru="Одно из самых масштабных обновлений Rigvanto. Теперь вы можете самостоятельно собирать компьютеры, выполнять индивидуальные заказы и заниматься ремонтом техники."
+           data-en="One of the biggest Rigvanto updates. Assemble computers, complete custom orders and provide hardware repair services.">
+            Одно из самых масштабных обновлений Rigvanto. Теперь вы можете самостоятельно собирать компьютеры, выполнять индивидуальные заказы и заниматься ремонтом техники.
+        </p>
+
+        <hr style="opacity:.15;margin:28px 0;">
+
+        <h3 data-ru="Интерактивная 3D-сборка ПК"
+            data-en="Interactive 3D PC Building">
+            Интерактивная 3D-сборка ПК
+        </h3>
+
+        <ul>
+            <li data-ru="Интерактивная установка комплектующих."
+                data-en="Interactive hardware installation.">
+                Интерактивная установка комплектующих.
+            </li>
+
+            <li data-ru="Вращение и масштабирование камеры."
+                data-en="Camera rotation and zoom.">
+                Вращение и масштабирование камеры.
+            </li>
+
+            <li data-ru="Подключение кабелей и охлаждения."
+                data-en="Cable connections and cooling installation.">
+                Подключение кабелей и охлаждения.
+            </li>
+
+            <li data-ru="Первый запуск, BIOS и POST."
+                data-en="First boot, BIOS and POST.">
+                Первый запуск, BIOS и POST.
+            </li>
+
+            <li data-ru="Установка операционной системы Flux OS."
+                data-en="Flux OS installation.">
+                Установка операционной системы Flux OS.
+            </li>
+
+            <li data-ru="Стресс-тестирование и контроль температур."
+                data-en="Stress testing and temperature monitoring.">
+                Стресс-тестирование и контроль температур.
+            </li>
+        </ul>
+
+
+        <h3 data-ru="Конфигуратор компьютеров"
+            data-en="PC Configurator">
+            Конфигуратор компьютеров
+        </h3>
+
+        <ul>
+            <li data-ru="294 модели комплектующих."
+                data-en="294 hardware models.">
+                294 модели комплектующих.
+            </li>
+
+            <li data-ru="Автоматическая проверка совместимости."
+                data-en="Automatic compatibility checks.">
+                Автоматическая проверка совместимости.
+            </li>
+
+            <li data-ru="Расчёт энергопотребления."
+                data-en="Power consumption calculations.">
+                Расчёт энергопотребления.
+            </li>
+
+            <li data-ru="Подбор охлаждения."
+                data-en="Cooling selection.">
+                Подбор охлаждения.
+            </li>
+
+            <li data-ru="Расчёт себестоимости и прибыли."
+                data-en="Cost and profit calculations.">
+                Расчёт себестоимости и прибыли.
+            </li>
+        </ul>
+
+
+        <h3 data-ru="Индивидуальные заказы"
+            data-en="Custom PC Orders">
+            Индивидуальные заказы
+        </h3>
+
+        <ul>
+            <li data-ru="10 типов индивидуальных заказов."
+                data-en="10 custom order types.">
+                10 типов индивидуальных заказов.
+            </li>
+
+            <li data-ru="Различные требования и бюджеты клиентов."
+                data-en="Different customer requirements and budgets.">
+                Различные требования и бюджеты клиентов.
+            </li>
+
+            <li data-ru="Подбор, сборка и тестирование компьютеров."
+                data-en="PC configuration, assembly and testing.">
+                Подбор, сборка и тестирование компьютеров.
+            </li>
+
+            <li data-ru="Влияние заказов на репутацию магазина."
+                data-en="Orders affect store reputation.">
+                Влияние заказов на репутацию магазина.
+            </li>
+        </ul>
+
+
+        <h3 data-ru="Готовые компьютеры"
+            data-en="Prebuilt Computers">
+            Готовые компьютеры
+        </h3>
+
+        <ul>
+            <li data-ru="Создание собственных моделей ПК."
+                data-en="Create your own PC models.">
+                Создание собственных моделей ПК.
+            </li>
+
+            <li data-ru="Назначение цен и продажа готовых сборок."
+                data-en="Set prices and sell prebuilt PCs.">
+                Назначение цен и продажа готовых сборок.
+            </li>
+
+            <li data-ru="Анализ прибыльности."
+                data-en="Profitability analysis.">
+                Анализ прибыльности.
+            </li>
+        </ul>
+
+
+        <h3 data-ru="Сервисный центр"
+            data-en="Service Center">
+            Сервисный центр
+        </h3>
+
+        <ul>
+            <li data-ru="9 видов сервисных услуг."
+                data-en="9 types of service jobs.">
+                9 видов сервисных услуг.
+            </li>
+
+            <li data-ru="Диагностика неисправностей."
+                data-en="Hardware diagnostics.">
+                Диагностика неисправностей.
+            </li>
+
+            <li data-ru="Ремонт и замена комплектующих."
+                data-en="Hardware repair and replacement.">
+                Ремонт и замена комплектующих.
+            </li>
+
+            <li data-ru="Проверка работоспособности."
+                data-en="System functionality testing.">
+                Проверка работоспособности.
+            </li>
+
+            <li data-ru="Гарантийные обращения."
+                data-en="Warranty claims.">
+                Гарантийные обращения.
+            </li>
+
+            <li data-ru="Гарантия сроком 30 игровых дней."
+                data-en="30 in-game day warranty.">
+                Гарантия сроком 30 игровых дней.
+            </li>
+        </ul>
+
+
+        <h3 data-ru="Управление бизнесом"
+            data-en="Business Management">
+            Управление бизнесом
+        </h3>
+
+        <ul>
+            <li data-ru="Расширенная финансовая аналитика."
+                data-en="Expanded financial analytics.">
+                Расширенная финансовая аналитика.
+            </li>
+
+            <li data-ru="Учёт прибыльности сборок."
+                data-en="PC build profitability tracking.">
+                Учёт прибыльности сборок.
+            </li>
+
+            <li data-ru="Развитие системы репутации."
+                data-en="Expanded reputation system.">
+                Развитие системы репутации.
+            </li>
+
+            <li data-ru="Управление заказами и сервисными услугами."
+                data-en="Order and service management.">
+                Управление заказами и сервисными услугами.
+            </li>
+        </ul>
+
+
+        <h3 data-ru="Обучение и технические изменения"
+            data-en="Tutorials and Technical Changes">
+            Обучение и технические изменения
+        </h3>
+
+        <ul>
+            <li data-ru="7 новых интерактивных уроков."
+                data-en="7 new interactive tutorials.">
+                7 новых интерактивных уроков.
+            </li>
+
+            <li data-ru="Расширение игровых систем."
+                data-en="Expanded gameplay systems.">
+                Расширение игровых систем.
+            </li>
+
+            <li data-ru="2143 успешно пройденные автоматические проверки."
+                data-en="2143 successfully completed automated checks.">
+                2143 успешно пройденные автоматические проверки.
+            </li>
+        </ul>
+
+        <hr style="opacity:.15;margin:28px 0;">
+
+        <h3 data-ru="Создавайте. Собирайте. Продавайте. Развивайтесь."
+            data-en="Create. Build. Sell. Grow.">
+            Создавайте. Собирайте. Продавайте. Развивайтесь.
+        </h3>
+
+        <p data-ru="Постройте собственную империю компьютерной техники!"
+           data-en="Build your own computer hardware empire!">
+            Постройте собственную империю компьютерной техники!
+        </p>
+
+        <span class="badge"
+              data-ru="Подготовлено к тестированию"
+              data-en="Ready for testing">
+            Подготовлено к тестированию
+        </span>
+
+    </article>
+
+</section>
+
+
+<section id="gallery">
+
+    <div class="eyebrow">02 / GAMEPLAY</div>
+
+    <h2 data-ru="Галерея игры"
+        data-en="Game gallery">
+        Галерея игры
+    </h2>
+
+    <div class="gallery">
+
+        <button class="shot" data-src="assets/game.webp">
+            <img loading="lazy" src="assets/game.webp" alt="Компьютерный магазин">
+            <span data-ru="Компьютерный магазин" data-en="Computer shop">Компьютерный магазин</span>
+        </button>
+
+        <button class="shot" data-src="assets/catalog.webp">
+            <img loading="lazy" src="assets/catalog.webp" alt="Ассортимент">
+            <span data-ru="Ассортимент" data-en="Product catalog">Ассортимент</span>
+        </button>
+
+        <button class="shot" data-src="assets/product.webp">
+            <img loading="lazy" src="assets/product.webp" alt="Анализ прибыли">
+            <span data-ru="Анализ прибыли" data-en="Profit analysis">Анализ прибыли</span>
+        </button>
+
+        <button class="shot" data-src="assets/recommendations.webp">
+            <img loading="lazy" src="assets/recommendations.webp" alt="Планирование закупок">
+            <span data-ru="Планирование закупок" data-en="Purchasing recommendations">Планирование закупок</span>
+        </button>
+
+        <button class="shot" data-src="assets/pricing.webp">
+            <img loading="lazy" src="assets/pricing.webp" alt="Ценообразование">
+            <span data-ru="Ценообразование" data-en="Pricing">Ценообразование</span>
+        </button>
+
+        <button class="shot" data-src="assets/expansion.webp">
+            <img loading="lazy" src="assets/expansion.webp" alt="Расширение магазина">
+            <span data-ru="Расширение магазина" data-en="Store expansion">Расширение магазина</span>
+        </button>
+
+    </div>
+
+</section>
+
+
+<section id="history">
+
+    <div class="eyebrow">03 / DEVELOPMENT</div>
+
+    <h2 data-ru="История разработки"
+        data-en="Development history">
+        История разработки
+    </h2>
+
+    <article class="panel">
+
+        <span class="badge"
+              data-ru="Последнее обновление"
+              data-en="Latest update">
+            Последнее обновление
+        </span>
+
+        <h3>0.5.0 — PC Building &amp; Service Update</h3>
+
+        <p data-ru="Интерактивная сборка компьютеров, конфигуратор, индивидуальные заказы, готовые ПК и сервисный центр."
+           data-en="Interactive PC building, configurator, custom orders, prebuilt computers and service center.">
+            Интерактивная сборка компьютеров, конфигуратор, индивидуальные заказы, готовые ПК и сервисный центр.
+        </p>
+
+        <a href="#updates"
+           data-ru="Полный список изменений ↑"
+           data-en="Full changelog ↑">
+            Полный список изменений ↑
+        </a>
+
+        <hr style="opacity:.15;margin:24px 0;">
+
+        <h3>0.4.3</h3>
+
+        <p data-ru="Финальная подготовка сборки к публикации."
+           data-en="Final build preparation for publication.">
+            Финальная подготовка сборки к публикации.
+        </p>
+
+        <hr style="opacity:.15;margin:24px 0;">
+
+        <h3>0.4.2</h3>
+
+        <p data-ru="Подготовка сборки к закрытому тестированию."
+           data-en="Build preparation for closed testing.">
+            Подготовка сборки к закрытому тестированию.
+        </p>
+
+    </article>
+
+</section>
+
+
+<section>
+
+    <a href="privacy.html"
+       data-ru="Политика конфиденциальности"
+       data-en="Privacy policy">
+        Политика конфиденциальности
+    </a>
+
+    ·
+
+    <a href="terms.html"
+       data-ru="Соглашение"
+       data-en="Terms">
+        Соглашение
+    </a>
+
+</section>
+
+</main>
+
+
+<dialog id="viewer">
+    <button id="close" aria-label="Close">✕</button>
+    <button id="prev" aria-label="Previous">‹</button>
+    <img alt="">
+    <button id="next" aria-label="Next">›</button>
+</dialog>
+
+
+<footer>
+    © 2026 LSi GameStudio
+</footer>
+
+</body>
+</html>
